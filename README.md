@@ -18,6 +18,10 @@ Addition documentation in a CHM Help file can be found at:
 
 ## Change Log
 
+### v1.0.0.4
+
+* Updated libraries due to Security Bug
+
 ### v1.0.0.3
 
 * Updated libraries due to Security Bug
